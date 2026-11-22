@@ -3,14 +3,14 @@
 .article-date {
   margin-bottom: 16px;
   color: variables.$muted-fg-color;
-  font-size: 0.9rem;
+  font-size: variables.$font-size-md;
   font-weight: variables.$font-weight-semibold;
 }
 
 .article-read-time {
   margin-bottom: 16px;
   color: variables.$muted-fg-color;
-  font-size: 0.9rem;
+  font-size: variables.$font-size-md;
   font-weight: variables.$font-weight-semibold;
 }
 
@@ -47,20 +47,73 @@
   }
 }
 
+h2 {
+  font-size: variables.$font-size-heading-two;
+}
+
+h3 {
+  font-size: variables.$font-size-heading-three;
+}
+
+h4 {
+  font-size: variables.$font-size-heading-four;
+}
+
+h5 {
+  font-size: variables.$font-size-heading-five;
+}
+
+h6 {
+  font-size: variables.$font-size-heading-six;
+}
+
+h2,
+h3,
+h4,
+h5,
+h6 {
+  .heading-permalink {
+    margin-left: 8px;
+    transition: opacity 0.2s ease;
+    opacity: 0;
+    color: variables.$info-color;
+    text-decoration: none;
+  }
+
+  &:hover .heading-permalink {
+    opacity: 1;
+  }
+}
+
+table {
+  width: 100%;
+  margin: 24px 0;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 8px 12px;
+  border: 1px solid variables.$selection-bg-color;
+  text-align: left;
+}
+
+th {
+  background-color: variables.$secondary-bg-color;
+  font-weight: variables.$font-weight-semibold;
+}
+
 .tag {
   display: inline-block;
   padding: 4px 12px;
-  transition: all 0.2s ease;
-  border: 1px solid variables.$info-color;
-  border-radius: 16px;
-  background-color: variables.$secondary-bg-color;
-  color: variables.$info-color;
-  font-size: 0.85rem;
+  transition: opacity 0.2s ease;
+  background-color: variables.$info-color;
+  color: variables.$primary-bg-color;
+  font-size: variables.$font-size-sm;
   font-weight: variables.$font-weight-semibold;
   cursor: pointer;
 
   &:hover {
-    background-color: variables.$info-color;
-    color: variables.$primary-bg-color;
+    opacity: 0.8;
   }
 }

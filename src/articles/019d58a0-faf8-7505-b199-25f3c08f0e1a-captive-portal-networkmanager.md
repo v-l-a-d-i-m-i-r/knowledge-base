@@ -25,7 +25,7 @@ date: 04-04-2026
     #!/bin/sh -e
     # Script to dispatch NetworkManager events
     #
-    # Runs shows a login webpage on walled garden networks.
+    # Shows a login webpage on walled garden networks.
     # See NetworkManager(8) for further documentation of the dispatcher events.
 
     PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin

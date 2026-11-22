@@ -13,12 +13,9 @@ date: 04-04-2026
 # xdg-mime Quick Reference
 
 `xdg-mime` is used to **query and set default applications** for MIME
-types and URL schemes.\
-This is what `xdg-open` relies on.
+types and URL schemes. This is what `xdg-open` relies on.
 
----
-
-## 🔍 Check what app is currently used
+## Check what app is currently used
 
 ### Check default app for a file type
 
@@ -41,9 +38,7 @@ xdg-mime query default x-scheme-handler/https
 xdg-mime query default inode/directory
 ```
 
----
-
-## 📦 Find the `.desktop` file name of an app
+## Find the `.desktop` file name of an app
 
 ```bash
 ls /usr/share/applications | grep -i firefox
@@ -56,9 +51,7 @@ You will get names like:
     org.kde.okular.desktop
     org.gnome.Nautilus.desktop
 
----
-
-## ✅ Set a default application
+## Set a default application
 
 ### Set Firefox as default browser
 
@@ -79,24 +72,18 @@ xdg-mime default org.kde.okular.desktop application/pdf
 xdg-mime default org.gnome.Nautilus.desktop inode/directory
 ```
 
----
+## Common MIME types
 
-## 🧠 Common MIME types
+| File Type  | MIME Type         |
+| ---------- | ----------------- |
+| PDF        | `application/pdf` |
+| PNG image  | `image/png`       |
+| JPEG image | `image/jpeg`      |
+| Text file  | `text/plain`      |
+| HTML file  | `text/html`       |
+| Directory  | `inode/directory` |
 
-File Type MIME Type
-
----
-
-PDF `application/pdf`
-PNG image `image/png`
-JPEG image `image/jpeg`
-Text file `text/plain`
-HTML file `text/html`
-Directory `inode/directory`
-
----
-
-## 🗂 Where settings are stored
+## Where settings are stored
 
 User config (most important):
 
@@ -116,17 +103,13 @@ x-scheme-handler/https=firefox.desktop
 inode/directory=org.gnome.Nautilus.desktop
 ```
 
----
-
-## 🐛 Debug what `xdg-open` is doing
+## Debug what `xdg-open` is doing
 
 ```bash
 XDG_UTILS_DEBUG_LEVEL=2 xdg-open file.pdf
 ```
 
----
-
-## 🧪 Test your changes
+## Test your changes
 
 ```bash
 xdg-open file.pdf
@@ -134,9 +117,7 @@ xdg-open https://example.com
 xdg-open .
 ```
 
----
+## Tip
 
-## 🧭 Tip
-
-You never configure `xdg-open` directly.\
-You configure MIME → `.desktop` mappings with `xdg-mime`.
+You never configure `xdg-open` directly.
+You configure MIME to `.desktop` mappings with `xdg-mime`.

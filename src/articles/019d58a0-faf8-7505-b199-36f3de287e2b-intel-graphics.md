@@ -24,7 +24,7 @@ date: 04-04-2026
    EndSection
    ```
 
-## Google chrome freezing
+## Google Chrome freezing
 
 1. ### Update intel settings (/etc/X11/xorg.conf.d/20-intel.conf)
    ```sh
@@ -34,7 +34,7 @@ date: 04-04-2026
      Option      "DRI" "2"
    EndSection
    ```
-2. ### Set the invironment variable
+2. ### Set the environment variable
    ```sh
    LIBGL_DRI3_DISABLE=1
    ```

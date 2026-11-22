@@ -63,7 +63,7 @@ date: 04-04-2026
    no-negcache
    ```
 
-4. ### Add dnsmasq as a first nameserver configuring openresolv (/etc/resolv.conf.head:
+4. ### Add dnsmasq as a first nameserver configuring openresolv (/etc/resolv.conf.head):
 
    ```sh
    # start /etc/resolv.conf.head

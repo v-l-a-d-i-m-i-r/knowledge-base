@@ -79,7 +79,11 @@ async function buildPages() {
     md.use(anchor, {
       level: 2,
       slugify,
-      permalink: anchor.permalink.headerLink(),
+      permalink: anchor.permalink.linkInsideHeader({
+        class: 'heading-permalink',
+        symbol: '#',
+        placement: 'after',
+      }),
       tabIndex: -1,
     });
     md.use(toc, { includeLevel: [2, 3, 4, 5, 6], slugify });
