@@ -47,9 +47,11 @@ ls /usr/share/applications | grep -i okular
 
 You will get names like:
 
-    firefox.desktop
-    org.kde.okular.desktop
-    org.gnome.Nautilus.desktop
+```text
+firefox.desktop
+org.kde.okular.desktop
+org.gnome.Nautilus.desktop
+```
 
 ## Set a default application
 
@@ -87,11 +89,15 @@ xdg-mime default org.gnome.Nautilus.desktop inode/directory
 
 User config (most important):
 
-    ~/.config/mimeapps.list
+```text
+~/.config/mimeapps.list
+```
 
 System defaults:
 
-    /usr/share/applications/mimeapps.list
+```text
+/usr/share/applications/mimeapps.list
+```
 
 Example content:
 

@@ -16,6 +16,7 @@ date: 04-04-2026
 ## Tearing
 
 1. ### Update intel settings (/etc/X11/xorg.conf.d/20-intel.conf)
+
    ```sh
    Section "Device"
      Identifier  "Intel Graphics"
@@ -27,6 +28,7 @@ date: 04-04-2026
 ## Google Chrome freezing
 
 1. ### Update intel settings (/etc/X11/xorg.conf.d/20-intel.conf)
+
    ```sh
    Section "Device"
      Identifier  "Intel Graphics"
@@ -34,7 +36,9 @@ date: 04-04-2026
      Option      "DRI" "2"
    EndSection
    ```
+
 2. ### Set the environment variable
+
    ```sh
    LIBGL_DRI3_DISABLE=1
    ```

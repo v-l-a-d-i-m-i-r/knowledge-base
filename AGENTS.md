@@ -2,7 +2,7 @@
 
 ## Project Structure
 
-```
+```text
 knowledge-base/
 ├── .husky/                           # Git hooks (pre-commit)
 ├── src/                              # Main source code
@@ -235,7 +235,7 @@ npm run prettier:check
 
 Always use [Conventional Commits](https://www.conventionalcommits.org/) format:
 
-```
+```text
 <type>(<task-id>|<scope>): <description>
 ```
 
@@ -244,7 +244,7 @@ Always use [Conventional Commits](https://www.conventionalcommits.org/) format:
 
 **Examples:**
 
-```
+```text
 feat(20260420125902): add markdown-it-anchor plugin
 fix(20260420125914): resolve anchor heading collision
 chore(deps): update markdown-it-table-of-contents

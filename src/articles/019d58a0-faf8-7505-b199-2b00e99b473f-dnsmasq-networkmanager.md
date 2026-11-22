@@ -13,13 +13,13 @@ date: 04-04-2026
 
 ## Var 1 (using dns plugin)
 
-1. ### Install dnsmasq:
+1. ### Install dnsmasq
 
    ```sh
    sudo pacman -S dnsmasq
    ```
 
-2. ### Configure NetworkManager (/etc/NetworkManager/NetworkManager.conf):
+2. ### Configure NetworkManager (/etc/NetworkManager/NetworkManager.conf)
 
    ```sh
    [main]
@@ -27,27 +27,28 @@ date: 04-04-2026
      dns=dnsmasq
    ```
 
-3. ### Configure dnsmasq (/etc/NetworkManager/dnsmasq.d/cache.conf):
+3. ### Configure dnsmasq (/etc/NetworkManager/dnsmasq.d/cache.conf)
 
    ```sh
    cache-size=1000
    no-negcache
    ```
 
-4. ### Restart NetworkManager (make sure dnsmasq service is disabled):
+4. ### Restart NetworkManager (make sure dnsmasq service is disabled)
+
    ```sh
    sudo systemctl restart NetworkManager
    ```
 
 ## Var 2 (using resolvconf)
 
-1. ### Install dnsmasq and openresolv:
+1. ### Install dnsmasq and openresolv
 
    ```sh
    sudo pacman -S dnsmasq openresolv
    ```
 
-2. ### Configure NetworkManager (/etc/NetworkManager/NetworkManager.conf):
+2. ### Configure NetworkManager (/etc/NetworkManager/NetworkManager.conf)
 
    ```sh
    [main]
@@ -56,14 +57,14 @@ date: 04-04-2026
      rc-manager=resolvconf
    ```
 
-3. ### Configure dnsmasq (/etc/dnsmasq.conf):
+3. ### Configure dnsmasq (/etc/dnsmasq.conf)
 
    ```sh
    cache-size=1000
    no-negcache
    ```
 
-4. ### Add dnsmasq as a first nameserver configuring openresolv (/etc/resolv.conf.head):
+4. ### Add dnsmasq as a first nameserver configuring openresolv (/etc/resolv.conf.head)
 
    ```sh
    # start /etc/resolv.conf.head
@@ -73,7 +74,7 @@ date: 04-04-2026
    # end /etc/resolv.conf.head
    ```
 
-5. ### Enable and start dnsmasq service:
+5. ### Enable and start dnsmasq service
 
    ```sh
    sudo systemctl enable dnsmasq
@@ -82,7 +83,7 @@ date: 04-04-2026
 
 6. ### Restart the system
 
-## See also:
+## See also
 
 [Using the NetworkManager’s DNSMasq plugin](https://fedoramagazine.org/using-the-networkmanagers-dnsmasq-plugin/)
 
