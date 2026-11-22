@@ -20,7 +20,7 @@ function createMd(): markdownIt {
 
 /** Extract all heading id values from rendered HTML. */
 function extractHeadingIds(html: string): string[] {
-  return [...html.matchAll(/<h[2-6][^>]*\sid="([^"]+)"/g)].map((m) => m[1]);
+  return [...html.matchAll(/<h[2-6][^>]*\sid="([^"]+)"/g)].map((m) => m[1] as string);
 }
 
 /** Extract all TOC anchor href values (fragment only, without #) from rendered HTML. */
@@ -28,7 +28,7 @@ function extractTocHrefs(html: string): string[] {
   const tocStart = html.indexOf('<div class="table-of-contents">');
   const tocEnd = html.indexOf('</div>', tocStart) + '</div>'.length;
   const tocHtml = html.substring(tocStart, tocEnd);
-  return [...tocHtml.matchAll(/href="#([^"]+)"/g)].map((m) => m[1]);
+  return [...tocHtml.matchAll(/href="#([^"]+)"/g)].map((m) => m[1] as string);
 }
 
 /** Assert every TOC href has a matching heading id and vice-versa. */

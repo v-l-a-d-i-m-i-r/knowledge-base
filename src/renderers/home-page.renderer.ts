@@ -1,7 +1,7 @@
 import { renderCss } from './css-file.renderer';
 import { renderFooter } from './footer.renderer';
 import { renderHeader } from './header.renderer';
-import { HomePageProperties } from '../common/home-page-properties';
+import type { HomePageProperties } from '../common/home-page-properties';
 
 export function renderHomePage(props: HomePageProperties): string {
   const buildId = props.buildId;

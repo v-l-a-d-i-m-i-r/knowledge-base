@@ -20,7 +20,7 @@ knowledge-base/
 ├── docker-compose.yml / Dockerfile*  # Docker configuration
 ├── package.json / package-lock.json  # Dependencies and scripts
 ├── tsconfig.json                     # TypeScript configuration
-├── jest.config.ts                    # Jest test configuration
+├── jest.config.cjs                   # Jest test configuration
 ├── nodemon.json                      # Nodemon configuration
 └── lint-staged.config.js             # Lint-staged configuration
 ```

@@ -1,4 +1,4 @@
-import { PageProperties } from './page-properties';
+import type { PageProperties } from './page-properties';
 
 export type ArticlePageProperties = PageProperties & {
   article: string;

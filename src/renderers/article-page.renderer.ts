@@ -2,7 +2,7 @@ import { renderCss } from './css-file.renderer';
 import { renderFooter } from './footer.renderer';
 import { renderHeader } from './header.renderer';
 import { renderJs } from './js-file.renderer';
-import { ArticlePageProperties } from '../common/article-page-properties';
+import type { ArticlePageProperties } from '../common/article-page-properties';
 
 export function renderArticlePage(props: ArticlePageProperties): string {
   const buildId = props.buildId;

@@ -12,7 +12,7 @@ import * as sass from 'sass';
 import { Logger } from 'tslog';
 import yaml from 'yaml';
 
-import { ArticleMeta, articleMetaSchema } from './common/article-meta';
+import { type ArticleMeta, articleMetaSchema } from './common/article-meta';
 import { renderArticlePage } from './renderers/article-page.renderer';
 import { renderHomePage } from './renderers/home-page.renderer';
 import { calcMd5Hash } from './utils';
@@ -34,7 +34,7 @@ const CSS_DIST_PATH = path.join(BUILD_PATH, './css');
 const SCSS_SRC_PATH = path.join(__dirname, './scss');
 const JS_SRC_PATH = path.join(__dirname, './js');
 const JS_DIST_PATH = path.join(BUILD_PATH, './js');
-const BUILD_ID = process.env.NODE_ENV === 'production' ? generateRandomString(8) : 'dev';
+const BUILD_ID = process.env['NODE_ENV'] === 'production' ? generateRandomString(8) : 'dev';
 
 async function checkFolderExists(dir: string): Promise<boolean> {
   try {

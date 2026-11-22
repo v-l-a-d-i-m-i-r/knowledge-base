@@ -10,7 +10,6 @@ module.exports = {
   extends: [
     'eslint:recommended',
     'airbnb-base',
-    'airbnb-typescript/base',
     'plugin:@typescript-eslint/recommended',
     'prettier', // should be last
   ],
@@ -52,7 +51,29 @@ module.exports = {
         },
       },
     ],
-    '@typescript-eslint/lines-between-class-members': [
+    camelcase: 'off',
+    'dot-notation': 'off',
+    '@typescript-eslint/dot-notation': ['error', { allowIndexSignaturePropertyAccess: true }],
+    'import/no-unresolved': [
+      'error',
+      { commonjs: true, caseSensitive: true, ignore: ['^markdown-it-metadata-block$'] },
+    ],
+    'no-use-before-define': 'off',
+    '@typescript-eslint/no-use-before-define': [
+      'error',
+      { functions: true, classes: true, variables: true },
+    ],
+    'no-unused-vars': 'off',
+    '@typescript-eslint/no-unused-vars': [
+      'error',
+      { vars: 'all', args: 'after-used', ignoreRestSiblings: true, caughtErrors: 'none' },
+    ],
+    'import/extensions': [
+      'error',
+      'ignorePackages',
+      { js: 'never', mjs: 'never', jsx: 'never', ts: 'never', tsx: 'never' },
+    ],
+    'lines-between-class-members': [
       'error',
       {
         enforce: [
@@ -95,6 +116,12 @@ module.exports = {
         message: 'Array destructuring is not allowed. Use direct array access instead (e.g., arr[0] instead of const [first] = arr). Rest patterns are allowed (e.g., const [...rest] = arr)',
       },
     ],
+  },
+  settings: {
+    'import/extensions': ['.js', '.ts', '.d.ts'],
+    'import/resolver': {
+      node: { extensions: ['.js', '.ts', '.d.ts'] },
+    },
   },
   env: {
     node: true,
